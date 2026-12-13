@@ -1,6 +1,6 @@
-# Repo Atlas · Astra 6.3
+# Repo Atlas · GPT-6.3 Astra
 
-**485 open-source GitHub repos to build with AI**, in one clean, searchable atlas.
+**The open-source atlas for GPT-6.3 Astra**: 485 GitHub repos to build with, in one clean, searchable map. Community concept, not an official OpenAI page.
 
 - 15 tabs: agents, coding agents, RAG, MCP, web & design, local LLMs, fine-tuning, prompts & evals, voice, image & video, scraping, automation, memory, robotics, learning
 - A spinning globe of every repo: drag to spin, click a dot to open it

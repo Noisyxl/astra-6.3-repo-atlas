@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Repo Atlas</title>
+<title>Repo Atlas · GPT-6.3 Astra</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' aria-hidden='true'%3E%3Cdefs%3E%3ClinearGradient id='lgA' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2319c37d'/%3E%3Cstop offset='.55' stop-color='%235b5bf7'/%3E%3Cstop offset='1' stop-color='%23b06bff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='%230b0b0c'/%3E%3Ccircle cx='16' cy='16.5' r='8.6' fill='none' stroke='%23fff' stroke-opacity='.92' stroke-width='1.6'/%3E%3Cellipse cx='16' cy='16.5' rx='3.6' ry='8.6' fill='none' stroke='%23fff' stroke-opacity='.55' stroke-width='1.3'/%3E%3Cpath d='M7.6 14.2h16.8M7.6 18.8h16.8' stroke='%23fff' stroke-opacity='.45' stroke-width='1.2'/%3E%3Ccircle cx='23.6' cy='8.8' r='3.4' fill='url(%23lgA)' stroke='%230b0b0c' stroke-width='1.6'/%3E%3C/svg%3E">
 <meta name="claude:search" content="Repo Atlas: a polished white directory of 485 open-source GitHub repositories for building with AI, with a spinning globe of every repo, tabs for agents, coding agents, RAG, MCP, local models, voice, image and video, scraping, automation and robotics, and generative cover art on every card. Open a repo for its summary, stars and similar projects, and assemble picks into a layered system diagram. Similar to an awesome list, an app store or a curated gallery.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,8 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 .logo b{position:relative;z-index:1;color:#fff;font-size:16px;font-weight:700;letter-spacing:-.6px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .brand em{font-style:normal;color:var(--mute);font-weight:500}
+.brand .ab{display:inline-flex;align-items:center;gap:6px;margin-left:2px;padding:4px 10px 4px 6px;border-radius:999px;background:linear-gradient(135deg,#0b0b0c,#24244a 60%,#3b2f8f);color:#fff;font-size:12px;font-weight:600;letter-spacing:-.1px;box-shadow:0 4px 14px rgba(59,47,143,.28),inset 0 1px 0 rgba(255,255,255,.14)}
+.brand .ab svg{width:16px;height:16px}
 .tabs{display:flex;gap:2px;margin-left:14px;padding:4px;border-radius:14px;background:var(--soft);position:relative}
 .tabs a{position:relative;z-index:1;padding:7px 15px;border-radius:10px;font-size:14px;font-weight:500;color:var(--mute);transition:color .25s;white-space:nowrap}
 .tabs a.on{color:var(--ink)}
@@ -50,7 +52,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 @media(max-width:640px){.hd .wrap{flex-wrap:wrap;height:auto;padding-top:10px;padding-bottom:10px;row-gap:10px}.tabs{order:3;width:100%;margin:0}.tabs a{flex:1;text-align:center;padding:8px 4px}.follow span{display:none}}
 </style>
 <header class="hd" id="hd"><div class="wrap">
- <a class="brand" href="#explore" aria-label="Repo Atlas home"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19c37d"/><stop offset=".55" stop-color="#5b5bf7"/><stop offset="1" stop-color="#b06bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="#0b0b0c"/><circle cx="16" cy="16.5" r="8.6" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="1.6"/><ellipse cx="16" cy="16.5" rx="3.6" ry="8.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.3"/><path d="M7.6 14.2h16.8M7.6 18.8h16.8" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><circle cx="23.6" cy="8.8" r="3.4" fill="url(#lgA)" stroke="#0b0b0c" stroke-width="1.6"/></svg>Repo Atlas<em>· open-source AI</em></a>
+ <a class="brand" href="#explore" aria-label="Repo Atlas home"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19c37d"/><stop offset=".55" stop-color="#5b5bf7"/><stop offset="1" stop-color="#b06bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="#0b0b0c"/><circle cx="16" cy="16.5" r="8.6" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="1.6"/><ellipse cx="16" cy="16.5" rx="3.6" ry="8.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.3"/><path d="M7.6 14.2h16.8M7.6 18.8h16.8" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><circle cx="23.6" cy="8.8" r="3.4" fill="url(#lgA)" stroke="#0b0b0c" stroke-width="1.6"/></svg>Repo Atlas<em class="ab"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="3.5" y="3.5" width="9" height="9" rx="2.2" fill="#fff"/><rect x="5.6" y="5.6" width="4.8" height="4.8" rx="1.2" fill="url(#lgA)"/><path d="M6 1.5v2M8 1.5v2M10 1.5v2M6 12.5v2M8 12.5v2M10 12.5v2M1.5 6h2M1.5 8h2M1.5 10h2M12.5 6h2M12.5 8h2M12.5 10h2" stroke="#fff" stroke-width="1" stroke-linecap="round"/></svg>GPT‑6.3 Astra</em></a>
  <nav class="tabs" id="tabs"><i id="tabInd"></i><a href="#explore" data-v="explore" class="on">Explore</a><a href="#builder" data-v="builder">System builder</a><a href="#stacks" data-v="stacks">Stacks</a></nav>
  <div class="rt"><span class="pill"><i></i>Updated Dec 13</span></div>
 </div></header>
@@ -63,7 +65,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 .eb{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 12px 5px 6px;font-size:13px;font-weight:500;color:var(--ink2);box-shadow:0 1px 2px rgba(0,0,0,.03)}
 .eb b{background:#0b0b0c;color:#fff;font-size:11.5px;border-radius:999px;padding:2px 8px;font-weight:600}
 .hl h1{font-size:52px;line-height:1.02;letter-spacing:-2.2px;margin:20px 0 0;font-weight:600;max-width:560px}
-.hl h1 span{background:linear-gradient(92deg,#0b0b0c 30%,#5b5bf7 75%,#10a37f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl h1 span{white-space:nowrap;background:linear-gradient(92deg,#0b0b0c 30%,#5b5bf7 75%,#10a37f);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hl p{color:#505055;margin:16px 0 0;max-width:470px;font-size:16.5px;line-height:1.55}
 .stats{display:flex;gap:34px;margin:26px 0 26px}
 .stats b{display:block;font-size:30px;letter-spacing:-1px;font-weight:600;line-height:1;font-variant-numeric:tabular-nums}
@@ -94,14 +96,14 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 <div class="wrap">
  <section class="hero">
   <div class="hl">
-   <span class="eb"><b>New</b>485 repos · refreshed from GitHub today</span>
-   <h1>Every open-source repo to <span>build with AI</span></h1>
-   <p>Agents, coding tools, RAG, MCP servers, local models, voice, video and robotics. Open any card for the short version, then snap repos together into your own system.</p>
+   <span class="eb"><b>GPT‑6.3 Astra</b>485 repos · refreshed from GitHub today</span>
+   <h1>The open-source atlas for <span>GPT‑6.3 Astra</span></h1>
+   <p>485 repos to plug into GPT‑6.3 Astra: agents, coding tools, RAG, MCP servers, local models, voice, video and robotics. Open any card for the short version, then snap repos together into your own Astra system.</p>
    <div class="stats"><div><b data-cnt="485" id="st-n">0</b><span>repos</span></div><div><b data-cnt="21.3" data-suf="M" id="st-s">0</b><span>GitHub stars</span></div><div><b data-cnt="15">0</b><span>categories</span></div></div>
    <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search agents, RAG, @owner, Python, MCP…" autocomplete="off" aria-label="Search repos"><span class="kbd mono">/</span></label>
    <div class="qs" id="qs"></div>
   </div>
-  <div class="gl" id="gl"><canvas id="globe"></canvas><div class="tt"><b>The AI repo globe</b><span>Every dot is a repo. Drag to spin, click to open.</span></div><div class="lg" id="glLeg"></div><div class="tip" id="tip"></div></div>
+  <div class="gl" id="gl"><canvas id="globe"></canvas><div class="tt"><b>The Astra repo globe</b><span>Every face is a real repo owner. Drag to spin, click to open.</span></div><div class="lg" id="glLeg"></div><div class="tip" id="tip"></div></div>
  </section>
 </div>
 
@@ -125,7 +127,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 </style>
 <div class="wrap">
  <section class="sec" id="featSec">
-  <div class="sh"><div><h2>Most starred</h2><p>The heavyweights everyone builds on.</p></div><div class="arr"><button data-sc="feat" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg></button><button data-sc="feat" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
+  <div class="sh"><div><h2>Most starred</h2><p>The heavyweights every Astra build starts from.</p></div><div class="arr"><button data-sc="feat" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg></button><button data-sc="feat" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m9 18 6-6-6-6"/></svg></button></div></div>
   <div class="row" id="feat"></div>
  </section>
  <section class="sec" id="freshSec" style="margin-top:30px">
@@ -148,7 +150,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 </style>
 <div class="wrap">
  <section class="cta">
-  <div class="tx"><h2>Snap repos into a working AI system</h2><p>Pick an interface, an agent framework, a model runner and your tools. The builder lines them up by layer and wires them together.</p><a href="#builder">Open the system builder →</a></div>
+  <div class="tx"><h2>Snap repos into a working Astra system</h2><p>Pick an interface, an agent framework, a model runner and your tools. The builder lines them up by layer and wires them together.</p><a href="#builder">Open the system builder →</a></div>
   <div class="dg"><svg id="ctaSvg" viewBox="0 0 560 300" preserveAspectRatio="xMidYMid meet"></svg></div>
  </section>
 </div>
@@ -307,7 +309,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 .sum span{font-size:12.5px;color:var(--mute)}
 </style>
 <div class="wrap">
- <div class="bh"><div><h2>System builder</h2><p>Add repos from any tab or the list on the right. They settle into layers, from what the user touches down to the tools and hardware underneath, and wire themselves up.</p></div>
+ <div class="bh"><div><h2>Astra system builder</h2><p>Add repos from any tab or the list on the right. They settle into layers, from what the user touches down to the tools and hardware underneath, and wire themselves up.</p></div>
   <div class="r"><button class="btn" id="clearBtn">Clear</button><button class="btn dk" id="copyBtn">Copy stack</button></div></div>
  <div class="pre" id="presets"></div>
  <div class="bw">
@@ -337,7 +339,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 .sk .btn{margin-top:auto;align-self:flex-start}
 </style>
 <div class="wrap">
- <div class="bh"><div><h2>Ready-made stacks</h2><p>Proven combinations for things people actually build. Load one into the builder and swap pieces out.</p></div></div>
+ <div class="bh"><div><h2>Ready-made Astra stacks</h2><p>Proven combinations for things people actually build. Load one into the builder and swap pieces out.</p></div></div>
  <div class="sg" id="stacks"></div>
 </div>
 </section>
@@ -348,7 +350,7 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 @media(max-width:720px){.ftr .wrap{grid-template-columns:1fr}}
 .ftr .brand{color:var(--ink)}
 </style>
-<footer class="ftr"><div class="wrap"><a class="brand" href="#explore"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19c37d"/><stop offset=".55" stop-color="#5b5bf7"/><stop offset="1" stop-color="#b06bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="#0b0b0c"/><circle cx="16" cy="16.5" r="8.6" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="1.6"/><ellipse cx="16" cy="16.5" rx="3.6" ry="8.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.3"/><path d="M7.6 14.2h16.8M7.6 18.8h16.8" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><circle cx="23.6" cy="8.8" r="3.4" fill="url(#lgB)" stroke="#0b0b0c" stroke-width="1.6"/></svg>Repo Atlas</a><span>Stars, forks and descriptions pulled from GitHub on Dec 13, 2026. Repo Atlas is not affiliated with GitHub or any listed project.</span><a class="fchip" data-follow href="#"><img class="nav" src="avatar.jpg" alt="noisy" width="128" height="128" decoding="async">
+<footer class="ftr"><div class="wrap"><a class="brand" href="#explore"><svg class="mk" viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="lgB" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#19c37d"/><stop offset=".55" stop-color="#5b5bf7"/><stop offset="1" stop-color="#b06bff"/></linearGradient></defs><rect width="32" height="32" rx="9" fill="#0b0b0c"/><circle cx="16" cy="16.5" r="8.6" fill="none" stroke="#fff" stroke-opacity=".92" stroke-width="1.6"/><ellipse cx="16" cy="16.5" rx="3.6" ry="8.6" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.3"/><path d="M7.6 14.2h16.8M7.6 18.8h16.8" stroke="#fff" stroke-opacity=".45" stroke-width="1.2"/><circle cx="23.6" cy="8.8" r="3.4" fill="url(#lgB)" stroke="#0b0b0c" stroke-width="1.6"/></svg>Repo Atlas</a><span>Stars, forks and descriptions pulled from GitHub on Dec 13, 2026. GPT‑6.3 Astra edition · community concept, not an official OpenAI page. Not affiliated with GitHub or any listed project.</span><a class="fchip" data-follow href="#"><img class="nav" src="avatar.jpg" alt="noisy" width="128" height="128" decoding="async">
 <span><b>Built by noisy</b><em>Follow for more</em></span></a></div></footer>
 
 <style>
@@ -447,13 +449,33 @@ a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inhe
 @media(max-width:640px){.cc{right:12px;left:12px;bottom:12px;width:auto}.cc .bub{right:0}body.has-tray .cc{bottom:84px}}
 @media(prefers-reduced-motion:reduce){.cc .ring,.cc .bub{animation:none}}
 </style>
+<style>
+/* real GitHub images */
+.ava{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:inherit;opacity:0;transition:opacity .35s;background:#fff}
+.ava.ok{opacity:1}
+.shot{position:absolute;left:14px;right:14px;top:52px;bottom:-14px;margin:0;border-radius:12px 12px 0 0;overflow:hidden;background:#fff;box-shadow:0 20px 40px -14px rgba(0,0,0,.45),0 0 0 1px rgba(0,0,0,.06);opacity:0;transform:translateY(10px);transition:opacity .5s,transform .5s var(--ease);z-index:1}
+.shot.ok{opacity:1;transform:none}
+.card:hover .shot.ok{transform:translateY(-5px)}
+.shot .bar{display:flex;align-items:center;gap:8px;height:24px;padding:0 9px;background:#f6f8fa;border-bottom:1px solid #e6e8eb}
+.shot .dt{display:flex;gap:4px;flex:none}.shot .dt i{width:7px;height:7px;border-radius:50%;background:#ff5f57}.shot .dt i+i{background:#febc2e}.shot .dt i+i+i{background:#28c840}
+.shot .url{flex:1;min-width:0;display:flex;align-items:center;justify-content:center;gap:5px;height:16px;border-radius:6px;background:#fff;border:1px solid #e6e8eb;font:500 10px/1 "Geist Mono",ui-monospace,monospace;color:#57606a;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding:0 8px}
+.shot .url svg{width:8px;height:8px;flex:none;opacity:.6}
+.shot img{display:block;width:100%;height:calc(100% - 24px);object-fit:cover;object-position:50% 0;opacity:0;transition:opacity .4s}
+.shot img.ok{opacity:1}
+.shot.big{left:28px;right:28px;top:50%;bottom:auto;transform:translateY(-46%);border-radius:16px;box-shadow:0 30px 60px -20px rgba(0,0,0,.5),0 0 0 1px rgba(0,0,0,.06)}
+.shot.big.ok{transform:translateY(-50%)}
+.shot.big .bar{height:32px;padding:0 12px}.shot.big .dt i{width:10px;height:10px}.shot.big .url{height:20px;font-size:11.5px}
+.shot.big img{height:auto;aspect-ratio:2/1}
+.sk .tp .shot{display:none}
+.cv:has(.shot.ok) .tw,.cv:has(.shot.ok) .rd,.mv:has(.shot.ok) .tw,.mv:has(.shot.ok) .rd{visibility:hidden}
+</style>
 <div class="ov" id="ov" aria-hidden="true"><div class="md" role="dialog" aria-modal="true" aria-labelledby="mTitle"><div class="mv" id="mv"></div><div class="mi" id="mi"></div></div></div>
 <aside class="cc" id="cc" aria-label="Creator">
  <div class="cd" role="dialog" aria-label="Follow noisy">
   <button class="x" id="ccX" aria-label="Minimize"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
   <div class="top"><span class="ring"><img class="nav" src="avatar.jpg" alt="noisy" width="128" height="128" decoding="async">
 <i></i></span><div class="who"><b>noisy</b><span data-handle>@noisyb0y1</span></div></div>
-  <p>I map the open-source AI stack: new repos, agent systems and robotics builds every week.</p>
+  <p>I map the open-source stack around GPT‑6.3 Astra: new repos, agent systems and robotics builds every week.</p>
   <div class="st"><span><b>485</b>repos mapped</span><span><b>15</b>categories</span><span><b>Weekly</b>updates</span></div>
   <a class="go" data-follow href="#"><svg class="xi" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-6.8 7.8L23 22h-6.2l-4.8-6.3L6.4 22H3.3l7.3-8.3L1 2h6.3l4.4 5.8L18.9 2Zm-1.1 18h1.7L6.3 3.9H4.5L17.8 20Z"/></svg><span>Follow noisy</span></a>
  </div>
@@ -555,7 +577,11 @@ function art(c,key){const r=rnd(hsh(key+'#'));const R=()=>r();let s='';
 let ICN={repo:{},icon:{},lang:{}};
 function idn(n){const h=hsh(n),r=rnd(h),hue=h%360;let s='';for(let y=0;y<5;y++)for(let x=0;x<3;x++)if(r()<.5){s+=`<rect x="${x}" y="${y}" width="1" height="1"/>`;if(x<2)s+=`<rect x="${4-x}" y="${y}" width="1" height="1"/>`}
  return `<svg viewBox="-.7 -.7 6.4 6.4" shape-rendering="crispEdges"><g fill="hsl(${hue},58%,${52+(h>>9)%12}%)">${s}</g></svg>`}
-function avi(n){const k=ICN.repo[n];return k&&ICN.icon[k]?`<b class="lgf">${ICN.icon[k]}</b>`:`<b class="lgf idn">${idn(n.split('/')[0])}</b>`}
+window.imgOk=e=>{if(e.naturalWidth>2)e.classList.add('ok');else e.remove()};
+const AV=(o,z=64)=>`https://avatars.githubusercontent.com/${encodeURIComponent(o)}?s=${z}`;
+const OG=n=>`https://opengraph.githubassets.com/1/${n.split('/').map(encodeURIComponent).join('/')}`;
+function avi(n,z=64){const k=ICN.repo[n],o=n.split('/')[0];return (k&&ICN.icon[k]?`<b class="lgf">${ICN.icon[k]}</b>`:`<b class="lgf idn">${idn(o)}</b>`)+`<img class="ava" src="${AV(o,z)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="imgOk(this)" onerror="this.remove()">`}
+function shot(r,big){const [o,n]=r.n.split('/');return `<figure class="shot${big?' big':''}"><span class="bar"><span class="dt"><i></i><i></i><i></i></span><span class="url"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 7V5a4 4 0 1 1 8 0v2h.5A1.5 1.5 0 0 1 14 8.5v5a1.5 1.5 0 0 1-1.5 1.5h-9A1.5 1.5 0 0 1 2 13.5v-5A1.5 1.5 0 0 1 3.5 7H4Zm1.5 0h5V5a2.5 2.5 0 0 0-5 0v2Z"/></svg>github.com/${esc(o)}/${esc(n)}</span></span><img src="${OG(r.n)}" alt="${esc(n)} on GitHub" loading="lazy" decoding="async" referrerpolicy="no-referrer" onload="imgOk(this);this.closest('.shot').classList.add('ok')" onerror="this.closest('.shot').remove()"></figure>`}
 const lgi=l=>ICN.lang[l]?`<span class="lgi">${ICN.lang[l]}</span>`:'';
 const README=new Set(['learn','prompts','web','media']);
 const LBG={Python:'#3572A5',TypeScript:'#3178c6',JavaScript:'#c9a400',Rust:'#b7410e',Go:'#00ADD8','C++':'#f34b7d',Java:'#b07219','Jupyter Notebook':'#DA5B0B'};
@@ -568,7 +594,7 @@ function term(r,big){const [o,n]=r.n.split('/');const L=[`<div><span class="p">�
  return `<div class="tw"><span class="dt"><i></i><i></i><i></i></span><span class="tl"><span class="rl">${avi(r.n)}</span>${esc(n)} — zsh</span>${L.join('')}</div>`}
 function readme(r){const [o,n]=r.n.split('/');const lc=LBG[r.l]||'#6e7781';
  return `<div class="rd"><div class="fh"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Z"/></svg>${esc(o)}/${esc(n)} / README.md</div><h5><span class="rl">${avi(r.n)}</span>${esc(n)}</h5><div class="bdg"><span><i>stars</i><b style="background:#e3a008">${K(r.s)}</b></span><span><i>forks</i><b style="background:#0969da">${K(r.f)}</b></span>${r.l?`<span><i>lang</i><b style="background:${lc}">${esc(r.l)}</b></span>`:''}${r.x?`<span><i>license</i><b style="background:#2da44e">${esc(r.x)}</b></span>`:''}</div><p>${esc(r.d)}</p></div>`}
-const cover=(r,big)=>README.has(r.c)?readme(r):term(r,big);
+const cover=(r,big)=>(README.has(r.c)?readme(r):term(r,big))+shot(r,big);
 const LOOPS={
  'openai/codex':['Coding agent loop',['Read the task','Plan the edit','Write code','Run tests in sandbox','Read the output','Fix and repeat'],'Every turn ends with tests, so the agent keeps iterating until the build is green.'],
  'langchain-ai/langgraph':['Graph state loop',['Input → state','Reason node','Conditional edge','Tool node','Update state','Checkpoint'],'Nodes read and write one shared state; edges decide whether to loop back or finish.'],
@@ -635,8 +661,9 @@ function countUp(){$$('[data-cnt]').forEach(el=>{const to=+el.dataset.cnt,suf=el
 function globe(){
  const cv=$('#globe'),box=$('#gl'),ctx=cv.getContext('2d'),tip=$('#tip');
  const L=[...R].sort((a,b)=>ORDER.indexOf(a.c)-ORDER.indexOf(b.c)||b.s-a.s),N=L.length,ga=Math.PI*(3-Math.sqrt(5));
- const P=L.map((r,i)=>{const y=1-2*(i+.5)/N,rr=Math.sqrt(1-y*y),th=i*ga;return {r,x:Math.cos(th)*rr,y,z:Math.sin(th)*rr,sz:2+Math.log10(r.s)*1.3,col:`hsl(${C[r.c][1]},${Math.max(45,C[r.c][2])}%,${Math.min(58,Math.max(42,C[r.c][3]))}%)`}});
+ const P=L.map((r,i)=>{const y=1-2*(i+.5)/N,rr=Math.sqrt(1-y*y),th=i*ga;return {r,x:Math.cos(th)*rr,y,z:Math.sin(th)*rr,sz:2+Math.log10(r.s)*1.3,ar:5.5+Math.max(0,Math.log10(r.s)-3.15)*4.2,col:`hsl(${C[r.c][1]},${Math.max(45,C[r.c][2])}%,${Math.min(58,Math.max(42,C[r.c][3]))}%)`}});
  const top=new Set(R.slice(0,16).map(r=>r.n));
+ const IMG={};P.forEach(p=>{const o=p.r.n.split('/')[0];if(IMG[o])return;const im=new Image();im.decoding='async';im.referrerPolicy='no-referrer';im.onload=()=>im._ok=im.naturalWidth>2;im.src=AV(o,64);IMG[o]=im});P.forEach(p=>p.im=IMG[p.r.n.split('/')[0]]);
  const links=[];for(let i=0;i<N;i++){let best=[],bd=[];for(let j=0;j<N;j++){if(i===j||P[j].r.c!==P[i].r.c)continue;const d=(P[i].x-P[j].x)**2+(P[i].y-P[j].y)**2+(P[i].z-P[j].z)**2;if(best.length<2||d<bd[1]){best.push(j);bd.push(d);const o=best.map((b,k)=>[b,bd[k]]).sort((a,b)=>a[1]-b[1]).slice(0,2);best=o.map(x=>x[0]);bd=o.map(x=>x[1])}}best.forEach(j=>j>i&&links.push([i,j]))}
  $('#glLeg').innerHTML=ORDER.slice(0,8).map(c=>`<span><i style="background:hsl(${C[c][1]},${Math.max(45,C[c][2])}%,52%)"></i>${esc(C[c][0])}</span>`).join('')+'<span>+7 more</span>';
  let W,H,dpr,rot=0,vel=.0028,tilt=-.32,drag=null,hover=-1,proj=[],vis=true;
@@ -650,9 +677,17 @@ function globe(){
   proj=P.map(p=>{const x=p.x*cr-p.z*sr,z0=p.x*sr+p.z*cr,y=p.y*ct-z0*st,z=p.y*st+z0*ct;return [cx+x*Rd,cy+y*Rd,z]});
   ctx.lineWidth=1;links.forEach(([a,b])=>{const A=proj[a],B=proj[b];if(A[2]<-.1&&B[2]<-.1)return;ctx.strokeStyle=P[a].col.replace('hsl','hsla').replace(')',`,${.1+.22*Math.max(0,(A[2]+B[2])/2)})`);ctx.beginPath();ctx.moveTo(A[0],A[1]);ctx.lineTo(B[0],B[1]);ctx.stroke()});
   const ord=proj.map((p,i)=>i).sort((a,b)=>proj[a][2]-proj[b][2]);
-  ord.forEach(i=>{const [x,y,z]=proj[i],p=P[i],a=z<0?.18+.25*(1+z):.55+.45*z,s=p.sz*(.75+.35*(z+1)/2)*(i===hover?1.8:1);ctx.globalAlpha=a;ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(x,y,s,0,7);ctx.fill();if(z>.2&&p.sz>8){ctx.globalAlpha=a*.25;ctx.beginPath();ctx.arc(x,y,s*2.2,0,7);ctx.fill()}});
+  ord.forEach(i=>{const [x,y,z]=proj[i],p=P[i],im=p.im;
+   if(z<-.05||!(im&&im._ok)){const a=z<0?.18+.25*(1+z):.55+.45*z,s=(im&&im._ok?2.2:p.sz)*(.75+.35*(z+1)/2)*(i===hover?1.8:1);ctx.globalAlpha=a;ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(x,y,s,0,7);ctx.fill();if(!(im&&im._ok)&&z>.2&&p.sz>8){ctx.globalAlpha=a*.25;ctx.beginPath();ctx.arc(x,y,s*2.2,0,7);ctx.fill()}return}
+   const k=Math.min(1,(z+.05)*1.6),r=p.ar*Math.min(1.25,Rd/230)*(.62+.38*z)*(i===hover?1.45:1);
+   ctx.globalAlpha=.35+.65*k;
+   if(z>.25){ctx.fillStyle='rgba(30,30,80,.14)';ctx.beginPath();ctx.arc(x,y+r*.35,r+2.5,0,7);ctx.fill()}
+   ctx.fillStyle=p.col;ctx.beginPath();ctx.arc(x,y,r+1.9,0,7);ctx.fill();
+   ctx.fillStyle='#fff';ctx.beginPath();ctx.arc(x,y,r+.6,0,7);ctx.fill();
+   ctx.save();ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.clip();ctx.drawImage(im,x-r,y-r,r*2,r*2);
+   if(z<.45){ctx.fillStyle=`rgba(236,234,255,${(.45-z)*1.1})`;ctx.fillRect(x-r,y-r,r*2,r*2)}ctx.restore()});
   ctx.globalAlpha=1;ctx.font='600 12px Geist,system-ui';ctx.textBaseline='middle';
-  ord.forEach(i=>{const [x,y,z]=proj[i];if(z<.35||!top.has(P[i].r.n))return;const t=P[i].r.n.split('/')[1],w=ctx.measureText(t).width+16;ctx.globalAlpha=Math.min(1,(z-.35)*3);ctx.fillStyle='rgba(255,255,255,.92)';ctx.strokeStyle='rgba(0,0,0,.06)';ctx.beginPath();ctx.roundRect(x+9,y-11,w,22,11);ctx.fill();ctx.stroke();ctx.fillStyle='#1b1b1d';ctx.fillText(t,x+17,y)});
+  ord.forEach(i=>{const [x,y,z]=proj[i];if(z<.35||!top.has(P[i].r.n))return;const t=P[i].r.n.split('/')[1],w=ctx.measureText(t).width+16;ctx.globalAlpha=Math.min(1,(z-.35)*3);ctx.fillStyle='rgba(255,255,255,.92)';ctx.strokeStyle='rgba(0,0,0,.06)';ctx.beginPath();const ro=(P[i].im&&P[i].im._ok?P[i].ar*(.62+.38*z)+4:9);ctx.roundRect(x+ro,y-11,w,22,11);ctx.fill();ctx.stroke();ctx.fillStyle='#1b1b1d';ctx.fillText(t,x+ro+8,y)});
   ctx.globalAlpha=1};
  frame();
  const pick=(mx,my)=>{let b=-1,bd=196;proj.forEach(([x,y,z],i)=>{if(z<0)return;const d=(x-mx)**2+(y-my)**2;if(d<bd){bd=d;b=i}});return b};
