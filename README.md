@@ -11,7 +11,7 @@ Stars, forks and descriptions were pulled from the GitHub API on Dec 13, 2026.
 Brand logos come from [LobeHub Icons](https://github.com/lobehub/lobe-icons) and [Simple Icons](https://github.com/simple-icons/simple-icons).
 Not affiliated with GitHub or any listed project.
 
-Built by [noisy](https://github.com/Noisyxl).
+Built by [noisy](https://x.com/noisyb0y1) · [@noisyb0y1](https://x.com/noisyb0y1).
 
 ## Run locally
 
